@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets & Config
+.env
+src/.env
+src/config.json
+
+# Databases
+*.db
+*.sqlite
+
+# Logs
+*.log
+bot_error.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
